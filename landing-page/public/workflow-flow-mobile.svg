@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 1530" role="img" aria-labelledby="title description">
+  <title id="title">PRISM notification and planned assistant workflows</title>
+  <desc id="description">A vertical diagram of the implemented Android notification pipeline, followed by a dashed proposed agentic question-answering pipeline.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="4" refY="7" orient="auto">
+      <path d="M0 0 8 0 4 8Z" fill="#a078ff"/>
+    </marker>
+    <marker id="planned-arrow" markerWidth="8" markerHeight="8" refX="4" refY="7" orient="auto">
+      <path d="M0 0 8 0 4 8Z" fill="#d4b775"/>
+    </marker>
+    <style>
+      text { font-family: "DM Sans", Arial, sans-serif; fill: #e8f1fa; }
+      .lane { font-family: "DM Mono", monospace; font-size: 13px; letter-spacing: 1px; fill: #d0bcff; }
+      .planned-lane { fill: #e1c582; }
+      .node { fill: #111b29; stroke: #704fb4; stroke-width: 2; }
+      .node-planned { fill: #15181e; stroke: #a88a53; stroke-width: 2; stroke-dasharray: 8 7; }
+      .title { font-size: 17px; font-weight: 600; }
+      .copy { font-size: 13px; fill: #aab9c9; }
+      .line { stroke: #a078ff; stroke-width: 3; fill: none; marker-end: url(#arrow); }
+      .line-planned { stroke: #d4b775; stroke-width: 3; stroke-dasharray: 8 7; fill: none; marker-end: url(#planned-arrow); }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="358" height="1528" rx="18" fill="#0b121d" stroke="#3b3151" stroke-width="2"/>
+  <text x="20" y="42" class="lane">IMPLEMENTED · ANDROID → FLUTTER</text>
+
+  <rect x="20" y="66" width="320" height="104" rx="13" class="node"/>
+  <text x="180" y="106" text-anchor="middle" class="title">Android apps</text>
+  <text x="180" y="134" text-anchor="middle" class="copy">Notification event</text>
+  <path d="M180 172v31" class="line"/>
+
+  <rect x="20" y="208" width="320" height="104" rx="13" class="node"/>
+  <text x="180" y="248" text-anchor="middle" class="title">Kotlin notification listener</text>
+  <text x="180" y="276" text-anchor="middle" class="copy">Extract available title and body</text>
+  <path d="M180 314v31" class="line"/>
+
+  <rect x="20" y="350" width="320" height="104" rx="13" class="node"/>
+  <text x="180" y="390" text-anchor="middle" class="title">Local processing</text>
+  <text x="180" y="418" text-anchor="middle" class="copy">TF-IDF categories · transaction parser</text>
+  <path d="M180 456v31" class="line"/>
+
+  <rect x="20" y="492" width="320" height="104" rx="13" class="node"/>
+  <text x="180" y="532" text-anchor="middle" class="title">Deduplicate and store</text>
+  <text x="180" y="560" text-anchor="middle" class="copy">Accepted notification records</text>
+  <path d="M180 598v31" class="line"/>
+
+  <rect x="20" y="634" width="320" height="104" rx="13" class="node"/>
+  <text x="180" y="674" text-anchor="middle" class="title">SQLite → Flutter</text>
+  <text x="180" y="702" text-anchor="middle" class="copy">prism_engine.db · sqflite · Riverpod</text>
+
+  <text x="20" y="798" class="lane planned-lane">PROPOSED · NOT IMPLEMENTED</text>
+  <rect x="20" y="822" width="320" height="100" rx="13" class="node-planned"/>
+  <text x="180" y="860" text-anchor="middle" class="title">User question</text>
+  <text x="180" y="887" text-anchor="middle" class="copy">Intent and time range</text>
+  <path d="M180 924v24" class="line-planned"/>
+
+  <rect x="20" y="953" width="320" height="100" rx="13" class="node-planned"/>
+  <text x="180" y="991" text-anchor="middle" class="title">Agent planner</text>
+  <text x="180" y="1018" text-anchor="middle" class="copy">Approved local tools</text>
+  <path d="M180 1055v24" class="line-planned"/>
+
+  <rect x="20" y="1084" width="320" height="100" rx="13" class="node-planned"/>
+  <text x="180" y="1122" text-anchor="middle" class="title">Data retrieval</text>
+  <text x="180" y="1149" text-anchor="middle" class="copy">Relevant saved records and totals</text>
+  <path d="M180 1186v24" class="line-planned"/>
+
+  <rect x="20" y="1215" width="320" height="100" rx="13" class="node-planned"/>
+  <text x="180" y="1253" text-anchor="middle" class="title">Bounded evidence</text>
+  <text x="180" y="1280" text-anchor="middle" class="copy">Traceable context for an answer</text>
+  <path d="M180 1317v24" class="line-planned"/>
+
+  <rect x="20" y="1346" width="320" height="100" rx="13" class="node-planned"/>
+  <text x="180" y="1384" text-anchor="middle" class="title">LLM and chat UI</text>
+  <text x="180" y="1411" text-anchor="middle" class="copy">Model integration and answer screen</text>
+</svg>

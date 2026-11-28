@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1400" viewBox="0 0 1600 1400" role="img" aria-labelledby="title description">
+  <title id="title">PRISM current and proposed architecture</title>
+  <desc id="description">Detailed current Android notification ingestion and shared SQLite read path, followed by a separately marked proposed agentic question-answering workflow.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0 0 10 5 0 10Z" fill="#75bff2"/>
+    </marker>
+    <marker id="planned-arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0 0 10 5 0 10Z" fill="#a2b7ca"/>
+    </marker>
+    <style>
+      text { font-family: "Segoe UI", Arial, sans-serif; fill: #e9edf3; }
+      .title { font-size: 34px; font-weight: 700; }
+      .subtitle { font-size: 16px; fill: #a4afbf; }
+      .lane { font-size: 15px; font-weight: 700; letter-spacing: .05em; fill: #91cef6; }
+      .node-title { font-size: 15px; font-weight: 600; }
+      .node-copy { font-size: 12px; fill: #b6c1d0; }
+      .small { font-size: 12px; fill: #a4afbf; }
+      .panel { fill: #0e141e; stroke: #263447; stroke-width: 1.5; }
+      .node { fill: #141e2c; stroke: #42627e; stroke-width: 1.5; }
+      .node-green { fill: #12231f; stroke: #43856a; stroke-width: 1.5; }
+      .node-db { fill: #17273a; stroke: #5ab9fc; stroke-width: 2; }
+      .node-planned { fill: #101a26; stroke: #7893ab; stroke-width: 1.5; stroke-dasharray: 7 6; }
+      .line { fill: none; stroke: #75bff2; stroke-width: 2; marker-end: url(#arrow); }
+      .line-planned { fill: none; stroke: #a2b7ca; stroke-width: 2; stroke-dasharray: 7 6; marker-end: url(#planned-arrow); }
+      .tag { fill: #132d40; stroke: #4a86ad; }
+      .planned-tag { fill: #182332; stroke: #67839d; stroke-dasharray: 5 4; }
+      .category { fill: #111a27; stroke: #31465c; }
+    </style>
+  </defs>
+
+  <rect width="1600" height="1400" fill="#080b12"/>
+  <text x="64" y="62" class="title">PRISM system architecture</text>
+  <text x="66" y="92" class="subtitle">Solid paths are implemented. Dashed paths are proposed for a future sprint.</text>
+
+  <rect x="44" y="126" width="1512" height="710" rx="18" class="panel"/>
+  <text x="76" y="174" class="lane">IMPLEMENTED · ANDROID NOTIFICATION INTAKE AND STORAGE</text>
+
+  <rect x="76" y="220" width="180" height="92" rx="12" class="node"/>
+  <text x="166" y="254" text-anchor="middle" class="node-title">Android OS</text>
+  <text x="166" y="278" text-anchor="middle" class="node-copy">Apps publish events</text>
+
+  <rect x="292" y="220" width="220" height="92" rx="12" class="node"/>
+  <text x="402" y="254" text-anchor="middle" class="node-title">Notification listener</text>
+  <text x="402" y="278" text-anchor="middle" class="node-copy">PrismNotificationListenerService</text>
+  <text x="402" y="296" text-anchor="middle" class="node-copy">Kotlin · Android service</text>
+
+  <rect x="548" y="220" width="194" height="92" rx="12" class="node"/>
+  <text x="645" y="254" text-anchor="middle" class="node-title">Text extraction</text>
+  <text x="645" y="278" text-anchor="middle" class="node-copy">Available notification</text>
+  <text x="645" y="296" text-anchor="middle" class="node-copy">title and body</text>
+
+  <rect x="778" y="204" width="326" height="124" rx="14" class="tag"/>
+  <text x="941" y="231" text-anchor="middle" class="node-title">Parallel local processing</text>
+  <rect x="794" y="246" width="142" height="66" rx="10" class="node"/>
+  <text x="865" y="270" text-anchor="middle" class="node-title">TF-IDF</text>
+  <text x="865" y="291" text-anchor="middle" class="node-copy">Category scores</text>
+  <rect x="946" y="246" width="142" height="66" rx="10" class="node-green"/>
+  <text x="1017" y="270" text-anchor="middle" class="node-title">Transaction parser</text>
+  <text x="1017" y="291" text-anchor="middle" class="node-copy">Amount · merchant · type</text>
+
+  <rect x="1138" y="220" width="174" height="92" rx="12" class="node-green"/>
+  <text x="1225" y="254" text-anchor="middle" class="node-title">Deduplication</text>
+  <text x="1225" y="278" text-anchor="middle" class="node-copy">Native listener path</text>
+  <text x="1225" y="296" text-anchor="middle" class="node-copy">then insert</text>
+
+  <rect x="1346" y="220" width="176" height="92" rx="12" class="node-db"/>
+  <text x="1434" y="254" text-anchor="middle" class="node-title">SQLite write</text>
+  <text x="1434" y="278" text-anchor="middle" class="node-copy">prism_engine.db</text>
+  <text x="1434" y="296" text-anchor="middle" class="node-copy">notifications table</text>
+
+  <path d="M256 266H288M512 266H544M742 266H774M1104 266H1134M1312 266H1342" class="line"/>
+
+  <rect x="76" y="376" width="790" height="126" rx="12" class="node"/>
+  <text x="104" y="411" class="node-title">Classifier output · six pilot categories + fallback</text>
+  <rect x="104" y="432" width="194" height="26" rx="13" class="category"/>
+  <text x="201" y="450" text-anchor="middle" class="small">Placement &amp; Jobs</text>
+  <rect x="310" y="432" width="218" height="26" rx="13" class="category"/>
+  <text x="419" y="450" text-anchor="middle" class="small">Banking &amp; Payments</text>
+  <rect x="540" y="432" width="196" height="26" rx="13" class="category"/>
+  <text x="638" y="450" text-anchor="middle" class="small">Deliveries &amp; Orders</text>
+  <rect x="104" y="466" width="164" height="26" rx="13" class="category"/>
+  <text x="186" y="484" text-anchor="middle" class="small">Bills &amp; Due Dates</text>
+  <rect x="280" y="466" width="190" height="26" rx="13" class="category"/>
+  <text x="375" y="484" text-anchor="middle" class="small">Travel &amp; Transport</text>
+  <rect x="482" y="466" width="234" height="26" rx="13" class="category"/>
+  <text x="599" y="484" text-anchor="middle" class="small">Appointments &amp; Reminders</text>
+  <text x="742" y="450" class="small">Unclassified fallback</text>
+  <text x="742" y="477" class="small">Multi-label thresholds</text>
+
+  <rect x="890" y="376" width="632" height="126" rx="12" class="node-green"/>
+  <text x="918" y="411" class="node-title">Financial fields are transaction data, not categories</text>
+  <text x="918" y="447" class="node-copy">TransactionModel: amount · merchant · txnType</text>
+  <text x="918" y="474" class="node-copy">txnType = DEBIT or CREDIT · totals are queried by the Flutter app</text>
+
+  <path d="M941 328V352H470V372M1017 328V352H1206V372" class="line"/>
+  <text x="76" y="552" class="small">Prototype note: body text is scored locally; thresholds are provisional, and similarity scores are not validated probabilities.</text>
+
+  <text x="76" y="604" class="lane">IMPLEMENTED · FLUTTER READS THE SAME APP-PRIVATE DATABASE</text>
+  <rect x="1290" y="644" width="232" height="92" rx="12" class="node-db"/>
+  <text x="1406" y="678" text-anchor="middle" class="node-title">Shared prism_engine.db</text>
+  <text x="1406" y="702" text-anchor="middle" class="node-copy">notifications table</text>
+
+  <rect x="1008" y="644" width="230" height="92" rx="12" class="node"/>
+  <text x="1123" y="678" text-anchor="middle" class="node-title">sqflite + SQL</text>
+  <text x="1123" y="702" text-anchor="middle" class="node-copy">Read and aggregate records</text>
+
+  <rect x="730" y="644" width="238" height="92" rx="12" class="node-green"/>
+  <text x="849" y="678" text-anchor="middle" class="node-title">Riverpod providers</text>
+  <text x="849" y="702" text-anchor="middle" class="node-copy">Dashboard and analytics state</text>
+
+  <rect x="390" y="644" width="300" height="92" rx="12" class="node-green"/>
+  <text x="540" y="678" text-anchor="middle" class="node-title">Flutter app screens</text>
+  <text x="540" y="702" text-anchor="middle" class="node-copy">Dashboard · category history · analytics</text>
+
+  <path d="M1290 690H1242M1008 690H972M730 690H694" class="line"/>
+  <text x="76" y="786" class="small">The Dart parser and deduplication utilities are separate components; the Android listener uses its Kotlin transaction parser.</text>
+
+  <rect x="44" y="872" width="1512" height="472" rx="18" class="panel"/>
+  <text x="76" y="920" class="lane">PROPOSED NEXT SPRINT · AGENTIC QUESTION-ANSWERING WORKFLOW</text>
+  <rect x="1240" y="890" width="282" height="38" rx="19" class="planned-tag"/>
+  <text x="1381" y="915" text-anchor="middle" class="small">PLANNED · NOT IMPLEMENTED</text>
+
+  <rect x="76" y="984" width="176" height="94" rx="12" class="node-planned"/>
+  <text x="164" y="1018" text-anchor="middle" class="node-title">User question</text>
+  <text x="164" y="1042" text-anchor="middle" class="node-copy">Question · date range</text>
+
+  <rect x="286" y="984" width="220" height="94" rx="12" class="node-planned"/>
+  <text x="396" y="1018" text-anchor="middle" class="node-title">Intent planner</text>
+  <text x="396" y="1042" text-anchor="middle" class="node-copy">Select approved task and tool</text>
+
+  <rect x="540" y="964" width="318" height="142" rx="14" class="node-planned"/>
+  <text x="699" y="993" text-anchor="middle" class="node-title">Proposed tool set</text>
+  <rect x="558" y="1008" width="282" height="26" rx="8" class="category"/>
+  <text x="699" y="1026" text-anchor="middle" class="small">Parameterized SQL · exact finance totals</text>
+  <rect x="558" y="1041" width="282" height="26" rx="8" class="category"/>
+  <text x="699" y="1059" text-anchor="middle" class="small">Local retrieval · relevant saved records</text>
+  <rect x="558" y="1074" width="282" height="22" rx="8" class="category"/>
+  <text x="699" y="1090" text-anchor="middle" class="small">Optional placement connector · future work</text>
+
+  <rect x="892" y="984" width="190" height="94" rx="12" class="node-planned"/>
+  <text x="987" y="1018" text-anchor="middle" class="node-title">Evidence boundary</text>
+  <text x="987" y="1042" text-anchor="middle" class="node-copy">Bounded · typed · traceable</text>
+
+  <rect x="1116" y="984" width="202" height="94" rx="12" class="node-planned"/>
+  <text x="1217" y="1018" text-anchor="middle" class="node-title">LLM response</text>
+  <text x="1217" y="1042" text-anchor="middle" class="node-copy">Model integration pending</text>
+
+  <rect x="1352" y="984" width="170" height="94" rx="12" class="node-planned"/>
+  <text x="1437" y="1018" text-anchor="middle" class="node-title">Chat interface</text>
+  <text x="1437" y="1042" text-anchor="middle" class="node-copy">Answer · errors · feedback</text>
+
+  <path d="M252 1031H282M506 1031H536M858 1031H888M1082 1031H1112M1318 1031H1348" class="line-planned"/>
+
+  <rect x="76" y="1160" width="1446" height="126" rx="12" class="planned-tag"/>
+  <text x="104" y="1196" class="node-title">Planned safety and privacy controls</text>
+  <text x="104" y="1230" class="node-copy">Keep financial arithmetic in validated local SQL · limit query ranges and result counts · retrieve only relevant records with source references</text>
+  <text x="104" y="1258" class="node-copy">Review consent and minimize context before any external model call · add timeouts, cancellation, visible errors, and explicit fallbacks</text>
+  <text x="76" y="1320" class="small">Gmail placement sync, retrieval, agent orchestration, model integration, and chat UI are separate planned work; none is part of the current app.</text>
+</svg>

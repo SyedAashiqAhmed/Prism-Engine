@@ -155,8 +155,8 @@ class _AnalyticsBody extends StatelessWidget {
           ),
           const SizedBox(height: 14),
           _Panel(
-            title: 'Monthly Overview',
-            subtitle: 'Expenses and income trend',
+            title: 'Monthly Cash Flow',
+            subtitle: 'Compare spending with money received',
             child: SizedBox(height: 210, child: _MonthlyChart(data: data)),
           ),
           const SizedBox(height: 14),
@@ -337,86 +337,132 @@ class _MonthlyChart extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final maxValue = data.monthlyTrend.fold<double>(
-      0,
-      (max, item) => item.spent > max ? item.spent : max,
-    );
-    final interval = maxValue <= 0 ? 1000.0 : maxValue / 3;
-    return LineChart(
-      LineChartData(
-        minY: 0,
-        maxY: maxValue <= 0 ? 3000 : maxValue * 1.25,
-        gridData: const FlGridData(show: true, drawVerticalLine: false),
-        titlesData: FlTitlesData(
-          topTitles: const AxisTitles(
-            sideTitles: SideTitles(showTitles: false),
-          ),
-          rightTitles: const AxisTitles(
-            sideTitles: SideTitles(showTitles: false),
-          ),
-          leftTitles: AxisTitles(
-            sideTitles: SideTitles(
-              showTitles: true,
-              reservedSize: 34,
-              interval: interval,
-              getTitlesWidget: (value, meta) => Text(
-                _compact(value),
-                style: const TextStyle(fontSize: 9, color: AppColors.textMuted),
-              ),
-            ),
-          ),
-          bottomTitles: AxisTitles(
-            sideTitles: SideTitles(
-              showTitles: true,
-              getTitlesWidget: (value, meta) {
-                final index = value.toInt();
-                if (index < 0 || index >= data.monthlyTrend.length) {
-                  return const SizedBox.shrink();
-                }
-                return Text(
-                  DateFormat('MMM').format(data.monthlyTrend[index].month),
-                  style: const TextStyle(
-                    fontSize: 9,
-                    color: AppColors.textMuted,
+    final maxValue = data.monthlyTrend.fold<double>(0, (max, month) {
+      final monthMax = month.spent > month.received
+          ? month.spent
+          : month.received;
+      return monthMax > max ? monthMax : max;
+    });
+    final maxY = maxValue <= 0 ? 1000.0 : maxValue * 1.2;
+    final interval = maxY / 4;
+
+    return Column(
+      children: [
+        Wrap(
+          spacing: 16,
+          runSpacing: 4,
+          children: const [
+            _ChartLegend(color: AppColors.debit, label: 'Spent'),
+            _ChartLegend(color: AppColors.credit, label: 'Received'),
+          ],
+        ),
+        const SizedBox(height: 8),
+        Expanded(
+          child: BarChart(
+            BarChartData(
+              minY: 0,
+              maxY: maxY,
+              alignment: BarChartAlignment.spaceAround,
+              groupsSpace: 8,
+              gridData: const FlGridData(show: true, drawVerticalLine: false),
+              titlesData: FlTitlesData(
+                topTitles: const AxisTitles(
+                  sideTitles: SideTitles(showTitles: false),
+                ),
+                rightTitles: const AxisTitles(
+                  sideTitles: SideTitles(showTitles: false),
+                ),
+                leftTitles: AxisTitles(
+                  sideTitles: SideTitles(
+                    showTitles: true,
+                    reservedSize: 34,
+                    interval: interval,
+                    getTitlesWidget: (value, meta) => Text(
+                      _compact(value),
+                      style: const TextStyle(
+                        fontSize: 9,
+                        color: AppColors.textMuted,
+                      ),
+                    ),
                   ),
+                ),
+                bottomTitles: AxisTitles(
+                  sideTitles: SideTitles(
+                    showTitles: true,
+                    reservedSize: 22,
+                    interval: 1,
+                    getTitlesWidget: (value, meta) {
+                      final index = value.toInt();
+                      if (index < 0 || index >= data.monthlyTrend.length) {
+                        return const SizedBox.shrink();
+                      }
+                      return Text(
+                        DateFormat(
+                          'MMM',
+                        ).format(data.monthlyTrend[index].month),
+                        style: const TextStyle(
+                          fontSize: 9,
+                          color: AppColors.textMuted,
+                        ),
+                      );
+                    },
+                  ),
+                ),
+              ),
+              borderData: FlBorderData(show: false),
+              barGroups: data.monthlyTrend.asMap().entries.map((entry) {
+                final month = entry.value;
+                return BarChartGroupData(
+                  x: entry.key,
+                  barsSpace: 4,
+                  barRods: [
+                    BarChartRodData(
+                      toY: month.spent,
+                      color: AppColors.debit,
+                      width: 9,
+                      borderRadius: BorderRadius.circular(3),
+                    ),
+                    BarChartRodData(
+                      toY: month.received,
+                      color: AppColors.credit,
+                      width: 9,
+                      borderRadius: BorderRadius.circular(3),
+                    ),
+                  ],
                 );
-              },
+              }).toList(),
             ),
           ),
         ),
-        borderData: FlBorderData(show: false),
-        lineBarsData: [
-          _line(
-            data.monthlyTrend
-                .asMap()
-                .entries
-                .map((entry) => FlSpot(entry.key.toDouble(), entry.value.spent))
-                .toList(),
-            AppColors.debit,
-          ),
-          _line(
-            data.monthlyTrend
-                .asMap()
-                .entries
-                .map(
-                  (entry) => FlSpot(entry.key.toDouble(), entry.value.received),
-                )
-                .toList(),
-            AppColors.credit,
-          ),
-        ],
-      ),
+      ],
     );
   }
+}
 
-  LineChartBarData _line(List<FlSpot> spots, Color color) => LineChartBarData(
-    spots: spots,
-    isCurved: true,
-    color: color,
-    barWidth: 2.5,
-    dotData: const FlDotData(show: false),
-    belowBarData: BarAreaData(show: true, color: color.withAlpha(18)),
-  );
+class _ChartLegend extends StatelessWidget {
+  final Color color;
+  final String label;
+
+  const _ChartLegend({required this.color, required this.label});
+
+  @override
+  Widget build(BuildContext context) {
+    return Row(
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        Container(
+          width: 8,
+          height: 8,
+          decoration: BoxDecoration(color: color, shape: BoxShape.circle),
+        ),
+        const SizedBox(width: 6),
+        Text(
+          label,
+          style: const TextStyle(fontSize: 11, color: AppColors.textSecondary),
+        ),
+      ],
+    );
+  }
 }
 
 class _CategoryChart extends StatelessWidget {

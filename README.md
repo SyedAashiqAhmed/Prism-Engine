@@ -2,14 +2,16 @@
 
 Prism Engine is a high-performance, privacy-first personal financial and notification intelligence engine built with Flutter.
 
+See [the architecture diagram and implementation status](docs/architecture.md).
+
 ## Architecture Highlights
 - **Package / Application ID:** `com.prism.engine`
 - **State Management:** Riverpod
 - **Local Persistence:** SQLite (Offline-first)
-- **AI Intelligence:** Streaming Google Gemini 1.5 Flash with token-optimized 2-Way Query Routing (Exact SQL Math vs. Semantic Retrieval)
-- **Automations:** Real-time bank SMS parser (debit/credit tracking), Gmail OAuth2 sync for high-priority placement alerts
+- **Implemented:** On-device notification classification prototype, financial transaction parsing/deduplication components, dashboard, and analytics
+- **Planned:** Gmail placement sync, Gemini/RAG assistant, and agentic query orchestration
 
-## Project Structure
+## Planned Structure from the Original Blueprint
 ```text
 lib/
 ├── core/

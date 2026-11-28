@@ -1,0 +1,2383 @@
+{
+ "start": "2026-11-26T05:45:20.020Z",
+ "round": 1,
+ "idle": 0,
+ "errors": 0,
+ "status": "fail",
+ "history": [
+  {
+   "at": "2026-11-26T07:41:38.782Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 12,
+   "round": 1,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-11-26T07:48:39.329Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 62,
+   "round": 1,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-11-26T08:04:50.844Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 62,
+   "round": 1,
+   "reused": true,
+   "stopHookActive": false
+  }
+ ],
+ "max": 3,
+ "marker": {
+  "page": null,
+  "dir": "C:\\main project",
+  "kind": "software",
+  "start": "2026-11-26T05:45:20.020Z",
+  "by": "start.mjs",
+  "url": "http://127.0.0.1:5173/",
+  "category": "Android notification organizer",
+  "primary": "Download APK"
+ },
+ "manual": true,
+ "roundKey": "ef759cc8cedf47b1:da39a3ee",
+ "roundFree": false,
+ "idleFree": false,
+ "blockKey": null,
+ "fp": "ef759cc8cedf47b1",
+ "page": "http://127.0.0.1:5173/",
+ "found": {
+  "fails": [
+   {
+    "check": "no-visual",
+    "where": "section#workflow \"How PRISM works\"",
+    "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "no-visual"
+    ],
+    "wheres": [
+     "section#workflow \"How PRISM works\""
+    ]
+   },
+   {
+    "check": "card-visual",
+    "where": "section#workflow > div.wrap > div.workflow-board > div.flow-track:nth-of-type(2) \"01 Android notification An app posts a n\"",
+    "msg": "5 cards hold only text: no picture, icon, UI fragment or effect in any of them",
+    "fix": "give the cards a visual: an inset panel with a UI fragment, a photograph or real icons",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "card-visual"
+    ],
+    "wheres": [
+     "section#workflow > div.wrap > div.workflow-board > div.flow-track:nth-of-type(2) \"01 Android notification An app posts a n\""
+    ]
+   },
+   {
+    "check": "card-visual",
+    "where": "section#workflow > div.wrap > div.workflow-board > div.flow-track.flow-track--planned \"01 User question A question about saved \"",
+    "msg": "5 cards hold only text: no picture, icon, UI fragment or effect in any of them",
+    "fix": "give the cards a visual: an inset panel with a UI fragment, a photograph or real icons",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "card-visual"
+    ],
+    "wheres": [
+     "section#workflow > div.wrap > div.workflow-board > div.flow-track.flow-track--planned \"01 User question A question about saved \""
+    ]
+   },
+   {
+    "check": "card-visual",
+    "where": "div.wrap > div.architecture-panel > div.architecture-lane:nth-of-type(2) > div.flow-track \"01 Android notification An app posts a n\"",
+    "msg": "5 cards hold only text: no picture, icon, UI fragment or effect in any of them",
+    "fix": "give the cards a visual: an inset panel with a UI fragment, a photograph or real icons",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "card-visual"
+    ],
+    "wheres": [
+     "div.wrap > div.architecture-panel > div.architecture-lane:nth-of-type(2) > div.flow-track \"01 Android notification An app posts a n\""
+    ]
+   },
+   {
+    "check": "card-visual",
+    "where": "div.wrap > div.architecture-panel > div.architecture-lane:nth-of-type(3) > div.flow-track \"01 Shared database The same app-private \"",
+    "msg": "4 cards hold only text: no picture, icon, UI fragment or effect in any of them",
+    "fix": "give the cards a visual: an inset panel with a UI fragment, a photograph or real icons",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "card-visual"
+    ],
+    "wheres": [
+     "div.wrap > div.architecture-panel > div.architecture-lane:nth-of-type(3) > div.flow-track \"01 Shared database The same app-private \""
+    ]
+   },
+   {
+    "check": "card-visual",
+    "where": "div.wrap > div.architecture-panel > div.planned-architecture > div.flow-track.flow-track--planned \"01 User question A question about saved \"",
+    "msg": "5 cards hold only text: no picture, icon, UI fragment or effect in any of them",
+    "fix": "give the cards a visual: an inset panel with a UI fragment, a photograph or real icons",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "card-visual"
+    ],
+    "wheres": [
+     "div.wrap > div.architecture-panel > div.planned-architecture > div.flow-track.flow-track--planned \"01 User question A question about saved \""
+    ]
+   },
+   {
+    "check": "copy-headings",
+    "where": "h2#workflow-title \"How PRISM works\"",
+    "msg": "\"How PRISM works\" names no product, part, place or section (15 headings like it; at most one brand line per page) (and 14 more like it: \"Deduplicate & write\", \"SQLite\", \"Approved data tools\", \"Evidence boundary\", ...)",
+    "fix": "name the thing in every heading: the product, a part, the place or a section noun",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "copy-headings"
+    ],
+    "wheres": [
+     "h2#workflow-title \"How PRISM works\""
+    ]
+   },
+   {
+    "check": "contrast",
+    "where": "div.phone-frame > div.phone-screen > div.phone-header > span.phone-brand-mark \"P\"",
+    "msg": "body text over a effect reads at 4.4:1 at its worst tenth (needs 4.5:1) (and 3 more like it: \"•••\", \"•••\", \"•••\")",
+    "fix": "put the text on a calm part of the picture, or on a solid panel",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "contrast"
+    ],
+    "wheres": [
+     "div.phone-frame > div.phone-screen > div.phone-header > span.phone-brand-mark \"P\""
+    ]
+   },
+   {
+    "check": "text-contrast",
+    "where": "footer#contact > div.wrap.footer-bottom > span:nth-of-type(1) \"© 2026 PRISM. Project showcase.\"",
+    "msg": "a caption, label or muted line in #657587 on #070a11 reads 4.19:1 (needs 4.5:1); 2 like it, like \"Built for Android · Fl\"",
+    "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "text-contrast"
+    ],
+    "wheres": [
+     "footer#contact > div.wrap.footer-bottom > span:nth-of-type(1) \"© 2026 PRISM. Project showcase.\""
+    ]
+   },
+   {
+    "check": "section-tile",
+    "where": "section#architecture \"Current and planned system architecture\"",
+    "msg": "the section is 1468px tall (1.63 screens at 1440x900), not one screen or two: the screen one screen on from its top (scroll 3807px) shows 568px of it and 332px of the next section, its heading \"Android app screen previews\" on screen",
+    "fix": "set every section after the hero to one screen or two (height: calc(var(--h,1) * 100vh)) and fit its content above --padb",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-tile"
+    ],
+    "wheres": [
+     "section#architecture \"Current and planned system architecture\""
+    ]
+   },
+   {
+    "check": "focus-visible",
+    "where": "div.wrap > div.architecture-panel:nth-of-type(2) > div.architecture-footer:nth-of-type(6) > a \"Open detailed SVG\"",
+    "msg": "Tab stop 14, a \"Open detailed SVG\": the focus lands on something you cannot see",
+    "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "focus-visible"
+    ],
+    "wheres": [
+     "div.wrap > div.architecture-panel:nth-of-type(2) > div.architecture-footer:nth-of-type(6) > a \"Open detailed SVG\""
+    ]
+   },
+   {
+    "check": "focus-visible",
+    "where": "div.wrap.about-layout > div.about-copy:nth-of-type(1) > div.about-links:nth-of-type(2) > a.button.button--outline \"View GitHub repository\"",
+    "msg": "Tab stop 15, a \"View GitHub repository\": the focus lands on something you cannot see",
+    "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "focus-visible"
+    ],
+    "wheres": [
+     "div.wrap.about-layout > div.about-copy:nth-of-type(1) > div.about-links:nth-of-type(2) > a.button.button--outline \"View GitHub repository\""
+    ]
+   },
+   {
+    "check": "focus-visible",
+    "where": "footer#contact > div.wrap.footer-main:nth-of-type(1) > div.footer-brand:nth-of-type(1) > a.brand \"PRISM home\"",
+    "msg": "Tab stop 16, a \"PRISM home\": the focus lands on something you cannot see",
+    "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "focus-visible"
+    ],
+    "wheres": [
+     "footer#contact > div.wrap.footer-main:nth-of-type(1) > div.footer-brand:nth-of-type(1) > a.brand \"PRISM home\""
+    ]
+   },
+   {
+    "check": "focus-visible",
+    "where": "footer#contact > div.wrap.footer-main:nth-of-type(1) > div.footer-column:nth-of-type(2) > a:nth-of-type(1) \"Features\"",
+    "msg": "Tab stop 17, a \"Features\": the focus lands on something you cannot see",
+    "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "focus-visible"
+    ],
+    "wheres": [
+     "footer#contact > div.wrap.footer-main:nth-of-type(1) > div.footer-column:nth-of-type(2) > a:nth-of-type(1) \"Features\""
+    ]
+   },
+   {
+    "check": "moment-none",
+    "where": "(the page)",
+    "msg": "a software page (--type) deals no moment: every kind carries one, two on a long page (moments.md)",
+    "fix": "deal one (moments.mjs pick --page software) and mount it in its own section",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "moment-none"
+    ],
+    "wheres": [
+     "(the page)"
+    ]
+   },
+   {
+    "check": "hero-screen",
+    "where": "section#home \"ANDROID NOTIFICATION ORGANIZERAndroid no\"",
+    "msg": "the hero ends at 887px on a 900px screen, 13px above the fold: it ends at the fold, 1px either way (SR-1)",
+    "fix": "make the hero exactly one screen (height: 100svh, its content fitted inside), never taller or shorter",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "hero-screen"
+    ],
+    "wheres": [
+     "section#home \"ANDROID NOTIFICATION ORGANIZERAndroid no\""
+    ]
+   },
+   {
+    "check": "hero-screen",
+    "where": "section#features \"BUILT AROUND YOUR ALERTSNotification cat\"",
+    "msg": "13px of the next section shows on the first screen (from 887px on a 900px screen): nothing below the hero shows at load (SR-1)",
+    "fix": "end the hero at the fold so nothing of the next section shows at load (hero height: 100svh)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "hero-screen"
+    ],
+    "wheres": [
+     "section#features \"BUILT AROUND YOUR ALERTSNotification cat\""
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "footer#contact \"PPRISMLocal-first notification organizat\"",
+    "msg": "the section is 254px tall (0.3 screens), 646px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+    "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height"
+    ],
+    "wheres": [
+     "footer#contact \"PPRISMLocal-first notification organizat\""
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "section#about \"ABOUT PRISMOrganize Android notification\"",
+    "msg": "the section is 545px tall (0.6 screens), 355px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+    "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height",
+     "screen-short",
+     "screen-height"
+    ],
+    "wheres": [
+     "section#about \"ABOUT PRISMOrganize Android notification\"",
+     "#about section.section.about-section \"ABOUT PRISMOrganize Android noti\""
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "section#technology \"THE REAL STACKBuilt with the tools alrea\"",
+    "msg": "the section is 567px tall (0.6 screens), 333px short of one screen (900px): every section after the hero is one screen or two, 2px either way (and 4 more like it: \"SYSTEM BLUEPRINTCurrent \", \"BUILT AROUND YOUR ALERTS\", \"A LOOK INSIDEAndroid app\") (SR-2)",
+    "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height",
+     "screen-short",
+     "screen-height"
+    ],
+    "wheres": [
+     "section#technology \"THE REAL STACKBuilt with the tools alrea\"",
+     "#technology section.section.technology-section \"THE REAL STACKBuilt with the too\""
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "section#workflow \"NOTIFICATION DATA FLOWHow PRISM worksThe\"",
+    "msg": "the section starts at 2041px, 241px below the screen grid (2 x 900px): sections start on whole screens (and 5 more like it: \"SYSTEM BLUEPRINTCurrent \", \"A LOOK INSIDEAndroid app\", \"ANDROID NOTIFICATION ORG\") (SR-2)",
+    "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height",
+     "screen-short",
+     "screen-height"
+    ],
+    "wheres": [
+     "section#workflow \"NOTIFICATION DATA FLOWHow PRISM worksThe\"",
+     "#workflow section.section.workflow-section \"NOTIFICATION DATA FLOWHow PRISM \""
+    ]
+   },
+   {
+    "check": "section-air",
+    "where": "section#architecture > div.wrap > div.architecture-panel > div.architecture-panel-heading \"LIVE IN THE APPANDROID → SQLITE → FLUTTE\"",
+    "msg": "a bottom border across 100% of the container, between the section's content: sections and their parts are told apart by air and ground, not lines (SR-3)",
+    "fix": "take the rule out: sections and their parts are parted by their ground and the air between them",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-air"
+    ],
+    "wheres": [
+     "section#architecture > div.wrap > div.architecture-panel > div.architecture-panel-heading \"LIVE IN THE APPANDROID → SQLITE → FLUTTE\""
+    ]
+   },
+   {
+    "check": "section-air",
+    "where": "section#architecture > div.wrap > div.architecture-panel > div.architecture-details \"CLASSIFICATION LABELSPlacement & Jobs · \"",
+    "msg": "a bottom border across 100% of the container, between the section's content: sections and their parts are told apart by air and ground, not lines (SR-3)",
+    "fix": "take the rule out: sections and their parts are parted by their ground and the air between them",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-air"
+    ],
+    "wheres": [
+     "section#architecture > div.wrap > div.architecture-panel > div.architecture-details \"CLASSIFICATION LABELSPlacement & Jobs · \""
+    ]
+   },
+   {
+    "check": "section-air",
+    "where": "div.wrap > div.architecture-panel > div.planned-architecture > div.architecture-panel-heading \"PROPOSED — NOT IMPLEMENTEDFUTURE ASSISTA\"",
+    "msg": "a bottom border across 97% of the container, between the section's content: sections and their parts are told apart by air and ground, not lines (and 2 more like it: \"Keep finance calculation\", \"Implemented ProposedOpen\") (SR-3)",
+    "fix": "take the rule out: sections and their parts are parted by their ground and the air between them",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-air"
+    ],
+    "wheres": [
+     "div.wrap > div.architecture-panel > div.planned-architecture > div.architecture-panel-heading \"PROPOSED — NOT IMPLEMENTEDFUTURE ASSISTA\""
+    ]
+   },
+   {
+    "check": "one-section",
+    "where": "h2#about-title \"Organize Android notification history\"",
+    "msg": "the screen at scroll 5151px (the top of section 6) shows 333px of section 7 and the heading of section 7 whole and the content of 2 sections, over 24px each beside section 6: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+    "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "one-section"
+    ],
+    "wheres": [
+     "h2#about-title \"Organize Android notification history\""
+    ]
+   },
+   {
+    "check": "one-section",
+    "where": "footer#contact \"PPRISMLocal-first notification organizat\"",
+    "msg": "the screen at scroll 5617px (the top of section 7) shows 254px of section 8 and the content of 2 sections, over 24px each beside section 7: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+    "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "one-section"
+    ],
+    "wheres": [
+     "footer#contact \"PPRISMLocal-first notification organizat\""
+    ]
+   },
+   {
+    "check": "one-section",
+    "where": "section#technology \"THE REAL STACKBuilt with the tools alrea\"",
+    "msg": "the screen at scroll 5400px (stride 6) shows 241px of section 6 and the content of 2 sections, over 24px each beside section 7: a screen shows one section (another may peek 8px, 24px WARN) (and 8 more like it: scroll 1800px, scroll 2700px, scroll 3600px) (SR-4)",
+    "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "one-section",
+     "neighbour"
+    ],
+    "wheres": [
+     "section#technology \"THE REAL STACKBuilt with the tools alrea\"",
+     "#technology section.section.technology-section \"THE REAL STACKBuilt with the too\""
+    ]
+   },
+   {
+    "check": "one-section",
+    "where": "section#architecture > div.wrap > div.architecture-panel \"LIVE IN THE APPANDROID → SQLITE → FLUTTE\"",
+    "msg": "a band: a box 85% of the section wide on a ground of its own that holds the heading or the intro: the section's own ground is the band (SR-4)",
+    "fix": "put every block of <main> in a <section>, and give a band its own section instead of a ground inside one",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "one-section",
+     "neighbour"
+    ],
+    "wheres": [
+     "section#architecture > div.wrap > div.architecture-panel \"LIVE IN THE APPANDROID → SQLITE → FLUTTE\"",
+     "#architecture section.section.architecture-section \"SYSTEM BLUEPRINTCurrent and plan\""
+    ]
+   },
+   {
+    "check": "one-heading",
+    "where": "div.phone-frame > div.phone-screen > div.phone-intro > h2 \"In focus.\"",
+    "msg": "the hero holds an h2 (1): its heading is the h1, and an h2 opens the next section (SR-5)",
+    "fix": "give each section one h2, first in its .wrap, and the hero only its h1",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "one-heading"
+    ],
+    "wheres": [
+     "div.phone-frame > div.phone-screen > div.phone-intro > h2 \"In focus.\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "div#root \"Skip to contentPPRISMHomeFeaturesArchite\"",
+    "msg": "a <div> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)",
+    "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "div#root \"Skip to contentPPRISMHomeFeaturesArchite\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "section#home > div.hero-grid-pattern",
+    "msg": "a child of section 1 beside its .wrap is no valid background layer: not img, picture, video or canvas; z-index auto, not 0 (SR-6)",
+    "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "section#home > div.hero-grid-pattern"
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "section#home > a.hero-scroll \"SCROLL TO EXPLORE\"",
+    "msg": "a child of section 1 beside its .wrap is no valid background layer: not img, picture, video or canvas; does not span the screen from 0 to 1440px; z-index auto, not 0; a hero layer with neither alt nor aria-hidden=\"true\" (and 3 more like it: \"ANDROID NOTIFICATION ORG\", \"ANDROID NOTIFICATION ORG\", \"PPRISMLocal-first notifi\") (SR-6)",
+    "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "section#home > a.hero-scroll \"SCROLL TO EXPLORE\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "div.phone-frame > div.phone-screen > div.phone-intro > h2 \"In focus.\"",
+    "msg": "the h2 starts 636px right of the container's left: every h1 and h2 starts on it, 2px either way (SR-6)",
+    "fix": "start the text on the container's left, or on the one split line every split shares",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "div.phone-frame > div.phone-screen > div.phone-intro > h2 \"In focus.\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "div.architecture-panel > div.planned-architecture > div.planned-footnote > span \"Keep finance calculations deterministic;\"",
+    "msg": "1 text block starts on a left line at x 172, 62px from the container's left: text starts on the container's left, or on one split line (x 628, 732, 836) (SR-6)",
+    "fix": "start the text on the container's left, or on the one split line every split shares",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "div.architecture-panel > div.planned-architecture > div.planned-footnote > span \"Keep finance calculations deterministic;\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "div.wrap > div.workflow-board > div.workflow-label:nth-of-type(1) > strong \"IMPLEMENTED TODAY\"",
+    "msg": "3 text blocks start on a left line at x 152, 42px from the container's left: text starts on the container's left, or on one split line (x 628, 732, 836) (also \"FUTURE WORK\", \"A possible next-sprint workflow,\") (SR-6)",
+    "fix": "start the text on the container's left, or on the one split line every split shares",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "div.wrap > div.workflow-board > div.workflow-label:nth-of-type(1) > strong \"IMPLEMENTED TODAY\""
+    ]
+   },
+   {
+    "check": "row-lines",
+    "where": "section#technology > div.wrap.technology-layout > div.technology-grid \"FlutterMobile UIDartApplication language\"",
+    "msg": "a row of 2 items: its first item starts at 584px, the container's left line at 110px (2px either way) (SR-7)",
+    "fix": "start the row's first item on the container's left line and end its last on the right line, every item one height",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "row-lines"
+    ],
+    "wheres": [
+     "section#technology > div.wrap.technology-layout > div.technology-grid \"FlutterMobile UIDartApplication language\""
+    ]
+   },
+   {
+    "check": "row-lines",
+    "where": "section#architecture > div.wrap > div.architecture-panel > div.architecture-details \"CLASSIFICATION LABELSPlacement & Jobs · \"",
+    "msg": "a row of 2 items: its first item starts at 133px, the container's left line at 110px; its last item ends at 1307px, the container's right line at 1330px (2px either way) (SR-7)",
+    "fix": "start the row's first item on the container's left line and end its last on the right line, every item one height",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "row-lines"
+    ],
+    "wheres": [
+     "section#architecture > div.wrap > div.architecture-panel > div.architecture-details \"CLASSIFICATION LABELSPlacement & Jobs · \""
+    ]
+   },
+   {
+    "check": "split-pair",
+    "where": "section#architecture > div.wrap > div.section-heading.section-heading--split \"SYSTEM BLUEPRINTCurrent and planned syst\"",
+    "msg": "the two columns of the split start 90px apart at the top: a split's columns are top-aligned, 8px either way (SR-8)",
+    "fix": "top-align both columns of the split (align-items: start)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "split-pair"
+    ],
+    "wheres": [
+     "section#architecture > div.wrap > div.section-heading.section-heading--split \"SYSTEM BLUEPRINTCurrent and planned syst\""
+    ]
+   },
+   {
+    "check": "split-pair",
+    "where": "section#screenshots > div.wrap > div.section-heading.section-heading--split \"A LOOK INSIDEAndroid app screen previews\"",
+    "msg": "the two columns of the split start 90px apart at the top: a split's columns are top-aligned, 8px either way (SR-8)",
+    "fix": "top-align both columns of the split (align-items: start)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "split-pair"
+    ],
+    "wheres": [
+     "section#screenshots > div.wrap > div.section-heading.section-heading--split \"A LOOK INSIDEAndroid app screen previews\""
+    ]
+   },
+   {
+    "check": "split-pair",
+    "where": "section#home > div.wrap.hero-layout \"ANDROID NOTIFICATION ORGANIZERAndroid no\"",
+    "msg": "the two columns of the split start 65px apart at the top: a split's columns are top-aligned, 8px either way (and 1 more like it: \"ABOUT PRISMOrganize Andr\") (SR-8)",
+    "fix": "top-align both columns of the split (align-items: start)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "split-pair"
+    ],
+    "wheres": [
+     "section#home > div.wrap.hero-layout \"ANDROID NOTIFICATION ORGANIZERAndroid no\""
+    ]
+   },
+   {
+    "check": "split-pair",
+    "where": "section#about > div.wrap.about-layout \"ABOUT PRISMOrganize Android notification\"",
+    "msg": "the split's columns are off the page's one pair of lines: its right column starts at x 884, the first split's at 691; its right column starts at x 884, on none of the split lines 628 (k=5), 732 (k=6), 836 (k=7) (SR-8)",
+    "fix": "start every split's right column on one shared line (wrap.left + k x (width + 24) / 12, k 5, 6 or 7; 6 on a place page) and end the left one 24px before it",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "split-pair"
+    ],
+    "wheres": [
+     "section#about > div.wrap.about-layout \"ABOUT PRISMOrganize Android notification\""
+    ]
+   },
+   {
+    "check": "heading-scale",
+    "where": "div.feature-grid > article.feature-card.feature-card--categories > div.feature-card-copy > h3 \"Give important alerts a place.\"",
+    "msg": "h3 headings in 4 sizes, 13px (\"Android notification\") to 21px (x1.62)",
+    "fix": "size headings by level: the h1 largest, one size per level, each level below the one above",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "heading-scale"
+    ],
+    "wheres": [
+     "div.feature-grid > article.feature-card.feature-card--categories > div.feature-card-copy > h3 \"Give important alerts a place.\""
+    ]
+   },
+   {
+    "check": "tap-size",
+    "where": "div.wrap > div.architecture-panel > div.architecture-footer > a \"Open detailed SVG\"",
+    "msg": "a 256x15px tap target: 5px from the next one (\"\"), so a thumb lands on the wrong one",
+    "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box",
+    "widths": [
+     320
+    ],
+    "from": "consistency",
+    "ids": [
+     "tap-size"
+    ],
+    "wheres": [
+     "div.wrap > div.architecture-panel > div.architecture-footer > a \"Open detailed SVG\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#home div.hero-visual \"9:41● ◔ ▰PPRISM ON DEVICEYOUR NO\"",
+    "msg": "starts at x 690.6; the lines are 110 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#home div.hero-visual \"9:41● ◔ ▰PPRISM ON DEVICEYOUR NO\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#features p.feature-index \"NEXT SPRINT / PLANNED\"",
+    "msg": "starts at x 651; the lines are 110 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#features p.feature-index \"NEXT SPRINT / PLANNED\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#features h3 \"Ask questions about your history\"",
+    "msg": "starts at x 651; the lines are 110 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#features h3 \"Ask questions about your history\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#features p \"A future agentic pipeline could \"",
+    "msg": "starts at x 651; the lines are 110 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#features p \"A future agentic pipeline could \""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#workflow p \"The current app captures and org\"",
+    "msg": "starts at x 750; the lines are 110 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#workflow p \"The current app captures and org\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#architecture p \"Current components are separated\"",
+    "msg": "starts at x 788.5; the lines are 110 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#architecture p \"Current components are separated\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#screenshots p \"Four screen concepts show the cu\"",
+    "msg": "starts at x 784.7; the lines are 110 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#screenshots p \"Four screen concepts show the cu\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#technology div.technology-grid \"FlutterMobile UIDartApplication \"",
+    "msg": "starts at x 583.8; the lines are 110 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#technology div.technology-grid \"FlutterMobile UIDartApplication \""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#about div.download-card \"ANDROID APPGet PRISMRelease link\"",
+    "msg": "starts at x 883.5; the lines are 110 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#about div.download-card \"ANDROID APPGet PRISMRelease link\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#contact div.footer-column \"EXPLOREFeaturesArchitectureScree\"",
+    "msg": "starts at x 920; the lines are 110 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#contact div.footer-column \"EXPLOREFeaturesArchitectureScree\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#contact div.footer-column \"PROJECTGitHub repositoryView res\"",
+    "msg": "starts at x 1140; the lines are 110 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#contact div.footer-column \"PROJECTGitHub repositoryView res\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#contact span \"Built for Android · Flutter + Ko\"",
+    "msg": "starts at x 1195.7; the lines are 110 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#contact span \"Built for Android · Flutter + Ko\""
+    ]
+   },
+   {
+    "check": "screen-short",
+    "where": "#home section.hero-section \"ANDROID NOTIFICATION ORGANIZERAn\"",
+    "msg": "810px tall; one screen under the nav is 900px",
+    "fix": "make the section one full screen (--h: 1, layout-v4.md section 2)",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "screen-short"
+    ],
+    "wheres": [
+     "#home section.hero-section \"ANDROID NOTIFICATION ORGANIZERAn\""
+    ]
+   },
+   {
+    "check": "screen-height",
+    "where": "#features section.section.features-section \"BUILT AROUND YOUR ALERTSNotifica\"",
+    "msg": "1154px, 1.28 screens; a section is exactly one or two (--h)",
+    "fix": "make the section exactly one or two screens (--h: 1 or 2)",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "screen-height"
+    ],
+    "wheres": [
+     "#features section.section.features-section \"BUILT AROUND YOUR ALERTSNotifica\""
+    ]
+   },
+   {
+    "check": "neighbour-ground",
+    "where": "#workflow section.section.workflow-section \"NOTIFICATION DATA FLOWHow PRISM \"",
+    "msg": "framed, 34px of #architecture section.section.architecture-section \"SYSTEM BLUEPRINTCurrent and plan\"'s ground shows",
+    "fix": "end the ground with the section",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "neighbour-ground"
+    ],
+    "wheres": [
+     "#workflow section.section.workflow-section \"NOTIFICATION DATA FLOWHow PRISM \""
+    ]
+   },
+   {
+    "check": "screen-height",
+    "where": "#architecture section.section.architecture-section \"SYSTEM BLUEPRINTCurrent and plan\"",
+    "msg": "1468px, 1.63 screens; a section is exactly one or two (--h)",
+    "fix": "make the section exactly one or two screens (--h: 1 or 2)",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "screen-height"
+    ],
+    "wheres": [
+     "#architecture section.section.architecture-section \"SYSTEM BLUEPRINTCurrent and plan\""
+    ]
+   },
+   {
+    "check": "screen-short",
+    "where": "#screenshots section.section.screenshots-section \"A LOOK INSIDEAndroid app screen \"",
+    "msg": "776px tall; one screen under the nav is 900px",
+    "fix": "make the section one full screen (--h: 1, layout-v4.md section 2)",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "screen-short",
+     "screen-height"
+    ],
+    "wheres": [
+     "#screenshots section.section.screenshots-section \"A LOOK INSIDEAndroid app screen \""
+    ]
+   },
+   {
+    "check": "neighbour",
+    "where": "#screenshots section.section.screenshots-section \"A LOOK INSIDEAndroid app screen \"",
+    "msg": "framed, 16px of #technology section.section.technology-section \"THE REAL STACKBuilt with the too\" shows",
+    "fix": "keep the next section's heading and picture out of this screen",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "neighbour"
+    ],
+    "wheres": [
+     "#screenshots section.section.screenshots-section \"A LOOK INSIDEAndroid app screen \""
+    ]
+   },
+   {
+    "check": "hero-fold",
+    "where": "#home section.hero-section \"ANDROID NOTIFICATION ORGANIZERAn\"",
+    "msg": "starts at y 77, not under the nav",
+    "fix": "the hero fills the first screen alone, its button inside it",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "hero-fold"
+    ],
+    "wheres": [
+     "#home section.hero-section \"ANDROID NOTIFICATION ORGANIZERAn\""
+    ]
+   }
+  ],
+  "warns": [
+   {
+    "check": "nav",
+    "where": "div#root > header.site-header > div.wrap.header-inner > a.brand \"P PRISM\"",
+    "msg": "the nav is lopsided: its first item starts 11px inside the content's edge (110px), while its last ends on the other edge",
+    "fix": "start the nav's first item and end its last on the content's two edges",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-headings",
+    "where": "div.feature-grid > article.feature-card.feature-card--categories > div.feature-card-copy > h3 \"Give important alerts a place.\"",
+    "msg": "the card title \"Give important alerts a place.\" names no product, part, place or section (2 card titles like it) (and 1 more like it: \"See the useful details.\")",
+    "fix": "name the thing in every heading: the product, a part, the place or a section noun",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-buttons",
+    "where": "div#download > button.button.button--outline \"Google Play\"",
+    "msg": "\"Google Play\" does not start with a verb (book, buy, try, start, get, see...)",
+    "fix": "label buttons with a verb and what the visitor gets (\"Book a room\", \"Start free trial\")",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "col-edge",
+    "where": "section#technology > div.wrap.technology-layout > div.technology-grid \"Flutter Mobile UI Dart Application langu\"",
+    "msg": "the second column starts at 4 places: 584px (section#technology), 691px (section#home), 788px (section#architecture, section#screenshots), 884px (section#about)",
+    "fix": "start the second column of every split on the same one or two grid columns",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "body-size",
+    "where": "section#workflow > div.wrap > div.section-heading.section-heading--split > p \"The current app captures and organizes n\"",
+    "msg": "3 of 3 paragraphs of running text are set under 16px (14px)",
+    "fix": "set running text at 16px or more",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#home / section#features",
+    "msg": "122px between these sections, -39% against the median 202px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "links",
+    "where": "header.site-header > div.wrap.header-inner > div.header-actions > a.header-download \"Download\"",
+    "msg": "\"Download\" only scrolls to #download, where nothing completes it",
+    "fix": "point every link at a real section, page or file",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "header.site-header > div.wrap.header-inner > nav.desktop-nav > a:nth-of-type(1) \"Home\"",
+    "msg": "\"Home\" opens a section headed \"Android notification organizer\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "header.site-header > div.wrap.header-inner > nav.desktop-nav > a:nth-of-type(2) \"Features\"",
+    "msg": "\"Features\" opens a section headed \"Notification categories and finance tools\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "header.site-header > div.wrap.header-inner > nav.desktop-nav > a:nth-of-type(4) \"Screenshots\"",
+    "msg": "\"Screenshots\" opens a section headed \"Android app screen previews\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "header.site-header > div.wrap.header-inner > div.header-actions > a.header-download \"Download\"",
+    "msg": "\"Download\" opens a section headed \"Get PRISM\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "orphan",
+    "where": "div.workflow-board > div.flow-track:nth-of-type(2) > article.flow-step:nth-of-type(2) > p \"Kotlin NotificationListenerService recei\"",
+    "msg": "its last line holds only \"it\" (and 2 more like it: \"Kotlin NotificationListe\", \"Agentic retrieval and an\")",
+    "fix": "rebalance the text (text-wrap: pretty, or a shorter line) so the last line holds more than one short word",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-length",
+    "where": "section#architecture \"Current and planned system architecture\"",
+    "msg": "4 sections over 90 words a screen outside the UI mocks (\"Current and planned syst\" 149, \"How PRISM works\" 147, \"Android app screen previ\" 122); 106 words a screen across the page (839 words in 7.9 screens): a tech page says it in about 80 or fewer",
+    "fix": "cut every section to its heading, one line and the product UI: the UI says the rest; no second paragraph, no list of feature sentences",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-current",
+    "where": "div#root > header.site-header",
+    "msg": "the nav stays on screen with 6 links to the page's sections, but never marks the one you are in (no link changes as the page scrolls)",
+    "fix": "mark the link of the section on screen (a colour, a weight or a line under it) as the visitor scrolls",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "one-screen",
+    "where": "section#technology \"Built with the tools already in PRISM.\"",
+    "msg": "1 section is shorter than the screen, so the next one's heading or picture shows with it: \"Built with the tools already in PRISM.\" is 567px of the 823px under the nav, and \"Organize Android notification \" shows below it",
+    "fix": "give each section the screen (min-height: 100svh less the nav, its content centred), or join two short ones into one",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "tap-size",
+    "where": "div#root > header.site-header > div.wrap.header-inner > a.brand \"P PRISM\"",
+    "msg": "a 96x31px tap target: under the 44px a phone needs",
+    "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box",
+    "widths": [
+     390,
+     320
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "tap-size",
+    "where": "header.site-header > div.wrap.header-inner > div.header-actions > button.menu-toggle",
+    "msg": "a 42x42px tap target: under the 44px a phone needs",
+    "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box",
+    "widths": [
+     390,
+     320
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "tap-size",
+    "where": "div.wrap > div.architecture-panel > div.architecture-footer > a \"Open detailed SVG\"",
+    "msg": "a 326x15px tap target: under the 44px a phone needs",
+    "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "tap-size",
+    "where": "footer#contact > div.wrap.footer-main > div.footer-brand > a.brand \"P PRISM\"",
+    "msg": "a 96x31px tap target: under the 44px a phone needs",
+    "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box",
+    "widths": [
+     390,
+     320
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "tap-size",
+    "where": "footer#contact > div.wrap.footer-main > div.footer-column:nth-of-type(2) > a:nth-of-type(1) \"Features\"",
+    "msg": "a 44x17px tap target: under the 44px a phone needs",
+    "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box",
+    "widths": [
+     390,
+     320
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "tap-size",
+    "where": "footer#contact > div.wrap.footer-main > div.footer-column:nth-of-type(3) > a.button.button--text \"GitHub repository\"",
+    "msg": "a 123x27px tap target: under the 44px a phone needs",
+    "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box",
+    "widths": [
+     390,
+     320
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "button-styles",
+    "where": "div.wrap.about-layout > div.about-copy > div.about-links > a.button.button--outline \"View GitHub repository\"",
+    "msg": "on the phone 4 buttons run the full width of their column, but  \"View GitHub repository\" is 212px of 358px: one action in two sizes",
+    "fix": "give every button the same width rule on the phone: all full width, or all at their own width",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "cta",
+    "where": "section#features \"Notification categories and finance tool\"",
+    "msg": "a section over 1.5 screens long with no link or button in it",
+    "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "cta",
+    "where": "section#workflow \"How PRISM works\"",
+    "msg": "a section over 1.5 screens long with no link or button in it",
+    "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "orphan",
+    "where": "article.concept-card:nth-of-type(4) > div.concept-screen.concept-screen--planned > div.planned-chat > p \"Agentic retrieval and an LLM-powered cha\"",
+    "msg": "its last line holds only \"app.\"",
+    "fix": "rebalance the text (text-wrap: pretty, or a shorter line) so the last line holds more than one short word",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-numbered",
+    "msg": "24 step numbers",
+    "fix": "number only steps that happen in order (references/copy-tells.md)",
+    "widths": [],
+    "from": "copy",
+    "where": "(the copy)",
+    "exact": false
+   },
+   {
+    "check": "copy-eyebrows",
+    "msg": "7 eyebrow or kicker labels",
+    "fix": "one or two a page; a heading that names the thing needs no label over it (references/copy-tells.md)",
+    "widths": [],
+    "from": "copy",
+    "where": "(the copy)",
+    "exact": false
+   }
+  ],
+  "crashed": [],
+  "seconds": {
+   "consistency": 141,
+   "layout": 15
+  }
+ },
+ "open": [
+  {
+   "check": "no-visual",
+   "where": "section#workflow \"How PRISM works\"",
+   "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+   "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "no-visual"
+   ],
+   "wheres": [
+    "section#workflow \"How PRISM works\""
+   ]
+  },
+  {
+   "check": "card-visual",
+   "where": "section#workflow > div.wrap > div.workflow-board > div.flow-track:nth-of-type(2) \"01 Android notification An app posts a n\"",
+   "msg": "5 cards hold only text: no picture, icon, UI fragment or effect in any of them",
+   "fix": "give the cards a visual: an inset panel with a UI fragment, a photograph or real icons",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "card-visual"
+   ],
+   "wheres": [
+    "section#workflow > div.wrap > div.workflow-board > div.flow-track:nth-of-type(2) \"01 Android notification An app posts a n\""
+   ]
+  },
+  {
+   "check": "card-visual",
+   "where": "section#workflow > div.wrap > div.workflow-board > div.flow-track.flow-track--planned \"01 User question A question about saved \"",
+   "msg": "5 cards hold only text: no picture, icon, UI fragment or effect in any of them",
+   "fix": "give the cards a visual: an inset panel with a UI fragment, a photograph or real icons",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "card-visual"
+   ],
+   "wheres": [
+    "section#workflow > div.wrap > div.workflow-board > div.flow-track.flow-track--planned \"01 User question A question about saved \""
+   ]
+  },
+  {
+   "check": "card-visual",
+   "where": "div.wrap > div.architecture-panel > div.architecture-lane:nth-of-type(2) > div.flow-track \"01 Android notification An app posts a n\"",
+   "msg": "5 cards hold only text: no picture, icon, UI fragment or effect in any of them",
+   "fix": "give the cards a visual: an inset panel with a UI fragment, a photograph or real icons",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "card-visual"
+   ],
+   "wheres": [
+    "div.wrap > div.architecture-panel > div.architecture-lane:nth-of-type(2) > div.flow-track \"01 Android notification An app posts a n\""
+   ]
+  },
+  {
+   "check": "card-visual",
+   "where": "div.wrap > div.architecture-panel > div.architecture-lane:nth-of-type(3) > div.flow-track \"01 Shared database The same app-private \"",
+   "msg": "4 cards hold only text: no picture, icon, UI fragment or effect in any of them",
+   "fix": "give the cards a visual: an inset panel with a UI fragment, a photograph or real icons",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "card-visual"
+   ],
+   "wheres": [
+    "div.wrap > div.architecture-panel > div.architecture-lane:nth-of-type(3) > div.flow-track \"01 Shared database The same app-private \""
+   ]
+  },
+  {
+   "check": "card-visual",
+   "where": "div.wrap > div.architecture-panel > div.planned-architecture > div.flow-track.flow-track--planned \"01 User question A question about saved \"",
+   "msg": "5 cards hold only text: no picture, icon, UI fragment or effect in any of them",
+   "fix": "give the cards a visual: an inset panel with a UI fragment, a photograph or real icons",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "card-visual"
+   ],
+   "wheres": [
+    "div.wrap > div.architecture-panel > div.planned-architecture > div.flow-track.flow-track--planned \"01 User question A question about saved \""
+   ]
+  },
+  {
+   "check": "copy-headings",
+   "where": "h2#workflow-title \"How PRISM works\"",
+   "msg": "\"How PRISM works\" names no product, part, place or section (15 headings like it; at most one brand line per page) (and 14 more like it: \"Deduplicate & write\", \"SQLite\", \"Approved data tools\", \"Evidence boundary\", ...)",
+   "fix": "name the thing in every heading: the product, a part, the place or a section noun",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "copy-headings"
+   ],
+   "wheres": [
+    "h2#workflow-title \"How PRISM works\""
+   ]
+  },
+  {
+   "check": "contrast",
+   "where": "div.phone-frame > div.phone-screen > div.phone-header > span.phone-brand-mark \"P\"",
+   "msg": "body text over a effect reads at 4.4:1 at its worst tenth (needs 4.5:1) (and 3 more like it: \"•••\", \"•••\", \"•••\")",
+   "fix": "put the text on a calm part of the picture, or on a solid panel",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "contrast"
+   ],
+   "wheres": [
+    "div.phone-frame > div.phone-screen > div.phone-header > span.phone-brand-mark \"P\""
+   ]
+  },
+  {
+   "check": "text-contrast",
+   "where": "footer#contact > div.wrap.footer-bottom > span:nth-of-type(1) \"© 2026 PRISM. Project showcase.\"",
+   "msg": "a caption, label or muted line in #657587 on #070a11 reads 4.19:1 (needs 4.5:1); 2 like it, like \"Built for Android · Fl\"",
+   "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "text-contrast"
+   ],
+   "wheres": [
+    "footer#contact > div.wrap.footer-bottom > span:nth-of-type(1) \"© 2026 PRISM. Project showcase.\""
+   ]
+  },
+  {
+   "check": "section-tile",
+   "where": "section#architecture \"Current and planned system architecture\"",
+   "msg": "the section is 1468px tall (1.63 screens at 1440x900), not one screen or two: the screen one screen on from its top (scroll 3807px) shows 568px of it and 332px of the next section, its heading \"Android app screen previews\" on screen",
+   "fix": "set every section after the hero to one screen or two (height: calc(var(--h,1) * 100vh)) and fit its content above --padb",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-tile"
+   ],
+   "wheres": [
+    "section#architecture \"Current and planned system architecture\""
+   ]
+  },
+  {
+   "check": "focus-visible",
+   "where": "div.wrap > div.architecture-panel:nth-of-type(2) > div.architecture-footer:nth-of-type(6) > a \"Open detailed SVG\"",
+   "msg": "Tab stop 14, a \"Open detailed SVG\": the focus lands on something you cannot see",
+   "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "focus-visible"
+   ],
+   "wheres": [
+    "div.wrap > div.architecture-panel:nth-of-type(2) > div.architecture-footer:nth-of-type(6) > a \"Open detailed SVG\""
+   ]
+  },
+  {
+   "check": "focus-visible",
+   "where": "div.wrap.about-layout > div.about-copy:nth-of-type(1) > div.about-links:nth-of-type(2) > a.button.button--outline \"View GitHub repository\"",
+   "msg": "Tab stop 15, a \"View GitHub repository\": the focus lands on something you cannot see",
+   "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "focus-visible"
+   ],
+   "wheres": [
+    "div.wrap.about-layout > div.about-copy:nth-of-type(1) > div.about-links:nth-of-type(2) > a.button.button--outline \"View GitHub repository\""
+   ]
+  },
+  {
+   "check": "focus-visible",
+   "where": "footer#contact > div.wrap.footer-main:nth-of-type(1) > div.footer-brand:nth-of-type(1) > a.brand \"PRISM home\"",
+   "msg": "Tab stop 16, a \"PRISM home\": the focus lands on something you cannot see",
+   "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "focus-visible"
+   ],
+   "wheres": [
+    "footer#contact > div.wrap.footer-main:nth-of-type(1) > div.footer-brand:nth-of-type(1) > a.brand \"PRISM home\""
+   ]
+  },
+  {
+   "check": "focus-visible",
+   "where": "footer#contact > div.wrap.footer-main:nth-of-type(1) > div.footer-column:nth-of-type(2) > a:nth-of-type(1) \"Features\"",
+   "msg": "Tab stop 17, a \"Features\": the focus lands on something you cannot see",
+   "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "focus-visible"
+   ],
+   "wheres": [
+    "footer#contact > div.wrap.footer-main:nth-of-type(1) > div.footer-column:nth-of-type(2) > a:nth-of-type(1) \"Features\""
+   ]
+  },
+  {
+   "check": "moment-none",
+   "where": "(the page)",
+   "msg": "a software page (--type) deals no moment: every kind carries one, two on a long page (moments.md)",
+   "fix": "deal one (moments.mjs pick --page software) and mount it in its own section",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "moment-none"
+   ],
+   "wheres": [
+    "(the page)"
+   ]
+  },
+  {
+   "check": "hero-screen",
+   "where": "section#home \"ANDROID NOTIFICATION ORGANIZERAndroid no\"",
+   "msg": "the hero ends at 887px on a 900px screen, 13px above the fold: it ends at the fold, 1px either way (SR-1)",
+   "fix": "make the hero exactly one screen (height: 100svh, its content fitted inside), never taller or shorter",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "hero-screen"
+   ],
+   "wheres": [
+    "section#home \"ANDROID NOTIFICATION ORGANIZERAndroid no\""
+   ]
+  },
+  {
+   "check": "hero-screen",
+   "where": "section#features \"BUILT AROUND YOUR ALERTSNotification cat\"",
+   "msg": "13px of the next section shows on the first screen (from 887px on a 900px screen): nothing below the hero shows at load (SR-1)",
+   "fix": "end the hero at the fold so nothing of the next section shows at load (hero height: 100svh)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "hero-screen"
+   ],
+   "wheres": [
+    "section#features \"BUILT AROUND YOUR ALERTSNotification cat\""
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "footer#contact \"PPRISMLocal-first notification organizat\"",
+   "msg": "the section is 254px tall (0.3 screens), 646px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+   "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height"
+   ],
+   "wheres": [
+    "footer#contact \"PPRISMLocal-first notification organizat\""
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "section#about \"ABOUT PRISMOrganize Android notification\"",
+   "msg": "the section is 545px tall (0.6 screens), 355px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+   "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height",
+    "screen-short",
+    "screen-height"
+   ],
+   "wheres": [
+    "section#about \"ABOUT PRISMOrganize Android notification\"",
+    "#about section.section.about-section \"ABOUT PRISMOrganize Android noti\""
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "section#technology \"THE REAL STACKBuilt with the tools alrea\"",
+   "msg": "the section is 567px tall (0.6 screens), 333px short of one screen (900px): every section after the hero is one screen or two, 2px either way (and 4 more like it: \"SYSTEM BLUEPRINTCurrent \", \"BUILT AROUND YOUR ALERTS\", \"A LOOK INSIDEAndroid app\") (SR-2)",
+   "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height",
+    "screen-short",
+    "screen-height"
+   ],
+   "wheres": [
+    "section#technology \"THE REAL STACKBuilt with the tools alrea\"",
+    "#technology section.section.technology-section \"THE REAL STACKBuilt with the too\""
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "section#workflow \"NOTIFICATION DATA FLOWHow PRISM worksThe\"",
+   "msg": "the section starts at 2041px, 241px below the screen grid (2 x 900px): sections start on whole screens (and 5 more like it: \"SYSTEM BLUEPRINTCurrent \", \"A LOOK INSIDEAndroid app\", \"ANDROID NOTIFICATION ORG\") (SR-2)",
+   "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height",
+    "screen-short",
+    "screen-height"
+   ],
+   "wheres": [
+    "section#workflow \"NOTIFICATION DATA FLOWHow PRISM worksThe\"",
+    "#workflow section.section.workflow-section \"NOTIFICATION DATA FLOWHow PRISM \""
+   ]
+  },
+  {
+   "check": "section-air",
+   "where": "section#architecture > div.wrap > div.architecture-panel > div.architecture-panel-heading \"LIVE IN THE APPANDROID → SQLITE → FLUTTE\"",
+   "msg": "a bottom border across 100% of the container, between the section's content: sections and their parts are told apart by air and ground, not lines (SR-3)",
+   "fix": "take the rule out: sections and their parts are parted by their ground and the air between them",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-air"
+   ],
+   "wheres": [
+    "section#architecture > div.wrap > div.architecture-panel > div.architecture-panel-heading \"LIVE IN THE APPANDROID → SQLITE → FLUTTE\""
+   ]
+  },
+  {
+   "check": "section-air",
+   "where": "section#architecture > div.wrap > div.architecture-panel > div.architecture-details \"CLASSIFICATION LABELSPlacement & Jobs · \"",
+   "msg": "a bottom border across 100% of the container, between the section's content: sections and their parts are told apart by air and ground, not lines (SR-3)",
+   "fix": "take the rule out: sections and their parts are parted by their ground and the air between them",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-air"
+   ],
+   "wheres": [
+    "section#architecture > div.wrap > div.architecture-panel > div.architecture-details \"CLASSIFICATION LABELSPlacement & Jobs · \""
+   ]
+  },
+  {
+   "check": "section-air",
+   "where": "div.wrap > div.architecture-panel > div.planned-architecture > div.architecture-panel-heading \"PROPOSED — NOT IMPLEMENTEDFUTURE ASSISTA\"",
+   "msg": "a bottom border across 97% of the container, between the section's content: sections and their parts are told apart by air and ground, not lines (and 2 more like it: \"Keep finance calculation\", \"Implemented ProposedOpen\") (SR-3)",
+   "fix": "take the rule out: sections and their parts are parted by their ground and the air between them",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-air"
+   ],
+   "wheres": [
+    "div.wrap > div.architecture-panel > div.planned-architecture > div.architecture-panel-heading \"PROPOSED — NOT IMPLEMENTEDFUTURE ASSISTA\""
+   ]
+  },
+  {
+   "check": "one-section",
+   "where": "h2#about-title \"Organize Android notification history\"",
+   "msg": "the screen at scroll 5151px (the top of section 6) shows 333px of section 7 and the heading of section 7 whole and the content of 2 sections, over 24px each beside section 6: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+   "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "one-section"
+   ],
+   "wheres": [
+    "h2#about-title \"Organize Android notification history\""
+   ]
+  },
+  {
+   "check": "one-section",
+   "where": "footer#contact \"PPRISMLocal-first notification organizat\"",
+   "msg": "the screen at scroll 5617px (the top of section 7) shows 254px of section 8 and the content of 2 sections, over 24px each beside section 7: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+   "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "one-section"
+   ],
+   "wheres": [
+    "footer#contact \"PPRISMLocal-first notification organizat\""
+   ]
+  },
+  {
+   "check": "one-section",
+   "where": "section#technology \"THE REAL STACKBuilt with the tools alrea\"",
+   "msg": "the screen at scroll 5400px (stride 6) shows 241px of section 6 and the content of 2 sections, over 24px each beside section 7: a screen shows one section (another may peek 8px, 24px WARN) (and 8 more like it: scroll 1800px, scroll 2700px, scroll 3600px) (SR-4)",
+   "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "one-section",
+    "neighbour"
+   ],
+   "wheres": [
+    "section#technology \"THE REAL STACKBuilt with the tools alrea\"",
+    "#technology section.section.technology-section \"THE REAL STACKBuilt with the too\""
+   ]
+  },
+  {
+   "check": "one-section",
+   "where": "section#architecture > div.wrap > div.architecture-panel \"LIVE IN THE APPANDROID → SQLITE → FLUTTE\"",
+   "msg": "a band: a box 85% of the section wide on a ground of its own that holds the heading or the intro: the section's own ground is the band (SR-4)",
+   "fix": "put every block of <main> in a <section>, and give a band its own section instead of a ground inside one",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "one-section",
+    "neighbour"
+   ],
+   "wheres": [
+    "section#architecture > div.wrap > div.architecture-panel \"LIVE IN THE APPANDROID → SQLITE → FLUTTE\"",
+    "#architecture section.section.architecture-section \"SYSTEM BLUEPRINTCurrent and plan\""
+   ]
+  },
+  {
+   "check": "one-heading",
+   "where": "div.phone-frame > div.phone-screen > div.phone-intro > h2 \"In focus.\"",
+   "msg": "the hero holds an h2 (1): its heading is the h1, and an h2 opens the next section (SR-5)",
+   "fix": "give each section one h2, first in its .wrap, and the hero only its h1",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "one-heading"
+   ],
+   "wheres": [
+    "div.phone-frame > div.phone-screen > div.phone-intro > h2 \"In focus.\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "div#root \"Skip to contentPPRISMHomeFeaturesArchite\"",
+   "msg": "a <div> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)",
+   "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "div#root \"Skip to contentPPRISMHomeFeaturesArchite\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "section#home > div.hero-grid-pattern",
+   "msg": "a child of section 1 beside its .wrap is no valid background layer: not img, picture, video or canvas; z-index auto, not 0 (SR-6)",
+   "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "section#home > div.hero-grid-pattern"
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "section#home > a.hero-scroll \"SCROLL TO EXPLORE\"",
+   "msg": "a child of section 1 beside its .wrap is no valid background layer: not img, picture, video or canvas; does not span the screen from 0 to 1440px; z-index auto, not 0; a hero layer with neither alt nor aria-hidden=\"true\" (and 3 more like it: \"ANDROID NOTIFICATION ORG\", \"ANDROID NOTIFICATION ORG\", \"PPRISMLocal-first notifi\") (SR-6)",
+   "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "section#home > a.hero-scroll \"SCROLL TO EXPLORE\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "div.phone-frame > div.phone-screen > div.phone-intro > h2 \"In focus.\"",
+   "msg": "the h2 starts 636px right of the container's left: every h1 and h2 starts on it, 2px either way (SR-6)",
+   "fix": "start the text on the container's left, or on the one split line every split shares",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "div.phone-frame > div.phone-screen > div.phone-intro > h2 \"In focus.\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "div.architecture-panel > div.planned-architecture > div.planned-footnote > span \"Keep finance calculations deterministic;\"",
+   "msg": "1 text block starts on a left line at x 172, 62px from the container's left: text starts on the container's left, or on one split line (x 628, 732, 836) (SR-6)",
+   "fix": "start the text on the container's left, or on the one split line every split shares",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "div.architecture-panel > div.planned-architecture > div.planned-footnote > span \"Keep finance calculations deterministic;\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "div.wrap > div.workflow-board > div.workflow-label:nth-of-type(1) > strong \"IMPLEMENTED TODAY\"",
+   "msg": "3 text blocks start on a left line at x 152, 42px from the container's left: text starts on the container's left, or on one split line (x 628, 732, 836) (also \"FUTURE WORK\", \"A possible next-sprint workflow,\") (SR-6)",
+   "fix": "start the text on the container's left, or on the one split line every split shares",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "div.wrap > div.workflow-board > div.workflow-label:nth-of-type(1) > strong \"IMPLEMENTED TODAY\""
+   ]
+  },
+  {
+   "check": "row-lines",
+   "where": "section#technology > div.wrap.technology-layout > div.technology-grid \"FlutterMobile UIDartApplication language\"",
+   "msg": "a row of 2 items: its first item starts at 584px, the container's left line at 110px (2px either way) (SR-7)",
+   "fix": "start the row's first item on the container's left line and end its last on the right line, every item one height",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "row-lines"
+   ],
+   "wheres": [
+    "section#technology > div.wrap.technology-layout > div.technology-grid \"FlutterMobile UIDartApplication language\""
+   ]
+  },
+  {
+   "check": "row-lines",
+   "where": "section#architecture > div.wrap > div.architecture-panel > div.architecture-details \"CLASSIFICATION LABELSPlacement & Jobs · \"",
+   "msg": "a row of 2 items: its first item starts at 133px, the container's left line at 110px; its last item ends at 1307px, the container's right line at 1330px (2px either way) (SR-7)",
+   "fix": "start the row's first item on the container's left line and end its last on the right line, every item one height",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "row-lines"
+   ],
+   "wheres": [
+    "section#architecture > div.wrap > div.architecture-panel > div.architecture-details \"CLASSIFICATION LABELSPlacement & Jobs · \""
+   ]
+  },
+  {
+   "check": "split-pair",
+   "where": "section#architecture > div.wrap > div.section-heading.section-heading--split \"SYSTEM BLUEPRINTCurrent and planned syst\"",
+   "msg": "the two columns of the split start 90px apart at the top: a split's columns are top-aligned, 8px either way (SR-8)",
+   "fix": "top-align both columns of the split (align-items: start)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "split-pair"
+   ],
+   "wheres": [
+    "section#architecture > div.wrap > div.section-heading.section-heading--split \"SYSTEM BLUEPRINTCurrent and planned syst\""
+   ]
+  },
+  {
+   "check": "split-pair",
+   "where": "section#screenshots > div.wrap > div.section-heading.section-heading--split \"A LOOK INSIDEAndroid app screen previews\"",
+   "msg": "the two columns of the split start 90px apart at the top: a split's columns are top-aligned, 8px either way (SR-8)",
+   "fix": "top-align both columns of the split (align-items: start)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "split-pair"
+   ],
+   "wheres": [
+    "section#screenshots > div.wrap > div.section-heading.section-heading--split \"A LOOK INSIDEAndroid app screen previews\""
+   ]
+  },
+  {
+   "check": "split-pair",
+   "where": "section#home > div.wrap.hero-layout \"ANDROID NOTIFICATION ORGANIZERAndroid no\"",
+   "msg": "the two columns of the split start 65px apart at the top: a split's columns are top-aligned, 8px either way (and 1 more like it: \"ABOUT PRISMOrganize Andr\") (SR-8)",
+   "fix": "top-align both columns of the split (align-items: start)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "split-pair"
+   ],
+   "wheres": [
+    "section#home > div.wrap.hero-layout \"ANDROID NOTIFICATION ORGANIZERAndroid no\""
+   ]
+  },
+  {
+   "check": "split-pair",
+   "where": "section#about > div.wrap.about-layout \"ABOUT PRISMOrganize Android notification\"",
+   "msg": "the split's columns are off the page's one pair of lines: its right column starts at x 884, the first split's at 691; its right column starts at x 884, on none of the split lines 628 (k=5), 732 (k=6), 836 (k=7) (SR-8)",
+   "fix": "start every split's right column on one shared line (wrap.left + k x (width + 24) / 12, k 5, 6 or 7; 6 on a place page) and end the left one 24px before it",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "split-pair"
+   ],
+   "wheres": [
+    "section#about > div.wrap.about-layout \"ABOUT PRISMOrganize Android notification\""
+   ]
+  },
+  {
+   "check": "heading-scale",
+   "where": "div.feature-grid > article.feature-card.feature-card--categories > div.feature-card-copy > h3 \"Give important alerts a place.\"",
+   "msg": "h3 headings in 4 sizes, 13px (\"Android notification\") to 21px (x1.62)",
+   "fix": "size headings by level: the h1 largest, one size per level, each level below the one above",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "heading-scale"
+   ],
+   "wheres": [
+    "div.feature-grid > article.feature-card.feature-card--categories > div.feature-card-copy > h3 \"Give important alerts a place.\""
+   ]
+  },
+  {
+   "check": "tap-size",
+   "where": "div.wrap > div.architecture-panel > div.architecture-footer > a \"Open detailed SVG\"",
+   "msg": "a 256x15px tap target: 5px from the next one (\"\"), so a thumb lands on the wrong one",
+   "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box",
+   "widths": [
+    320
+   ],
+   "from": "consistency",
+   "ids": [
+    "tap-size"
+   ],
+   "wheres": [
+    "div.wrap > div.architecture-panel > div.architecture-footer > a \"Open detailed SVG\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#home div.hero-visual \"9:41● ◔ ▰PPRISM ON DEVICEYOUR NO\"",
+   "msg": "starts at x 690.6; the lines are 110 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#home div.hero-visual \"9:41● ◔ ▰PPRISM ON DEVICEYOUR NO\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#features p.feature-index \"NEXT SPRINT / PLANNED\"",
+   "msg": "starts at x 651; the lines are 110 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#features p.feature-index \"NEXT SPRINT / PLANNED\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#features h3 \"Ask questions about your history\"",
+   "msg": "starts at x 651; the lines are 110 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#features h3 \"Ask questions about your history\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#features p \"A future agentic pipeline could \"",
+   "msg": "starts at x 651; the lines are 110 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#features p \"A future agentic pipeline could \""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#workflow p \"The current app captures and org\"",
+   "msg": "starts at x 750; the lines are 110 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#workflow p \"The current app captures and org\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#architecture p \"Current components are separated\"",
+   "msg": "starts at x 788.5; the lines are 110 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#architecture p \"Current components are separated\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#screenshots p \"Four screen concepts show the cu\"",
+   "msg": "starts at x 784.7; the lines are 110 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#screenshots p \"Four screen concepts show the cu\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#technology div.technology-grid \"FlutterMobile UIDartApplication \"",
+   "msg": "starts at x 583.8; the lines are 110 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#technology div.technology-grid \"FlutterMobile UIDartApplication \""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#about div.download-card \"ANDROID APPGet PRISMRelease link\"",
+   "msg": "starts at x 883.5; the lines are 110 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#about div.download-card \"ANDROID APPGet PRISMRelease link\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#contact div.footer-column \"EXPLOREFeaturesArchitectureScree\"",
+   "msg": "starts at x 920; the lines are 110 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#contact div.footer-column \"EXPLOREFeaturesArchitectureScree\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#contact div.footer-column \"PROJECTGitHub repositoryView res\"",
+   "msg": "starts at x 1140; the lines are 110 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#contact div.footer-column \"PROJECTGitHub repositoryView res\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#contact span \"Built for Android · Flutter + Ko\"",
+   "msg": "starts at x 1195.7; the lines are 110 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#contact span \"Built for Android · Flutter + Ko\""
+   ]
+  },
+  {
+   "check": "screen-short",
+   "where": "#home section.hero-section \"ANDROID NOTIFICATION ORGANIZERAn\"",
+   "msg": "810px tall; one screen under the nav is 900px",
+   "fix": "make the section one full screen (--h: 1, layout-v4.md section 2)",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "screen-short"
+   ],
+   "wheres": [
+    "#home section.hero-section \"ANDROID NOTIFICATION ORGANIZERAn\""
+   ]
+  },
+  {
+   "check": "screen-height",
+   "where": "#features section.section.features-section \"BUILT AROUND YOUR ALERTSNotifica\"",
+   "msg": "1154px, 1.28 screens; a section is exactly one or two (--h)",
+   "fix": "make the section exactly one or two screens (--h: 1 or 2)",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "screen-height"
+   ],
+   "wheres": [
+    "#features section.section.features-section \"BUILT AROUND YOUR ALERTSNotifica\""
+   ]
+  },
+  {
+   "check": "neighbour-ground",
+   "where": "#workflow section.section.workflow-section \"NOTIFICATION DATA FLOWHow PRISM \"",
+   "msg": "framed, 34px of #architecture section.section.architecture-section \"SYSTEM BLUEPRINTCurrent and plan\"'s ground shows",
+   "fix": "end the ground with the section",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "neighbour-ground"
+   ],
+   "wheres": [
+    "#workflow section.section.workflow-section \"NOTIFICATION DATA FLOWHow PRISM \""
+   ]
+  },
+  {
+   "check": "screen-height",
+   "where": "#architecture section.section.architecture-section \"SYSTEM BLUEPRINTCurrent and plan\"",
+   "msg": "1468px, 1.63 screens; a section is exactly one or two (--h)",
+   "fix": "make the section exactly one or two screens (--h: 1 or 2)",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "screen-height"
+   ],
+   "wheres": [
+    "#architecture section.section.architecture-section \"SYSTEM BLUEPRINTCurrent and plan\""
+   ]
+  },
+  {
+   "check": "screen-short",
+   "where": "#screenshots section.section.screenshots-section \"A LOOK INSIDEAndroid app screen \"",
+   "msg": "776px tall; one screen under the nav is 900px",
+   "fix": "make the section one full screen (--h: 1, layout-v4.md section 2)",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "screen-short",
+    "screen-height"
+   ],
+   "wheres": [
+    "#screenshots section.section.screenshots-section \"A LOOK INSIDEAndroid app screen \""
+   ]
+  },
+  {
+   "check": "neighbour",
+   "where": "#screenshots section.section.screenshots-section \"A LOOK INSIDEAndroid app screen \"",
+   "msg": "framed, 16px of #technology section.section.technology-section \"THE REAL STACKBuilt with the too\" shows",
+   "fix": "keep the next section's heading and picture out of this screen",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "neighbour"
+   ],
+   "wheres": [
+    "#screenshots section.section.screenshots-section \"A LOOK INSIDEAndroid app screen \""
+   ]
+  },
+  {
+   "check": "hero-fold",
+   "where": "#home section.hero-section \"ANDROID NOTIFICATION ORGANIZERAn\"",
+   "msg": "starts at y 77, not under the nav",
+   "fix": "the hero fills the first screen alone, its button inside it",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "hero-fold"
+   ],
+   "wheres": [
+    "#home section.hero-section \"ANDROID NOTIFICATION ORGANIZERAn\""
+   ]
+  }
+ ],
+ "waived": [],
+ "warnCount": 27,
+ "at": "2026-11-26T08:04:50.845Z"
+}
